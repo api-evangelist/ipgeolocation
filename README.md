@@ -64,16 +64,18 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-IPGeolocation.io is a multi-product IP intelligence platform offering IP geolocation, IP security/threat intelligence, ASN lookup, abuse contact, timezone, astronomy (sunrise, sunset, moon phase, celestial position), and user-agent parsing APIs. All endpoints are served under https://api.ipgeolocation.io with API-key authentication. The free plan offers 1,000 credits/day; paid plans (Starter through Premium) scale from 150K to 5M requests/month, with custom Enterprise pricing on top.
+IPGeolocation.io is a multi-product IP intelligence platform offering IP geolocation, IP security/threat intelligence, ASN lookup, abuse contact, timezone, astronomy (sunrise, sunset, moon phase, celestial position), and user-agent parsing APIs. All endpoints are served under https://api.ipgeolocation.io with API-key authentication. The free plan offers 1,000 credits/day; paid plans (Starter through Premium) scale from 150K to 5M credits/month (a request can cost more than one credit), with custom Enterprise pricing on top.
 
-**Areas:** Geocoding · IP Geolocation · IP Intelligence · IP Security · ASN Lookup · Abuse Contact · Timezone · Astronomy · User Agent · Threat Intelligence · Public APIs
+**Areas:** IP Geolocation · IP Intelligence · IP Security · ASN Lookup · Abuse Contact · Timezone · Astronomy · User Agent · Threat Intelligence · Public APIs
 
 ## IPGeolocation.io on APIs.io
 
 Everything profiled for IPGeolocation.io is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/ipgeolocation/](https://apis.io/providers/ipgeolocation/)** — or go straight to one of the APIs or properties below.
 
-### APIs (7)
+### APIs (9)
 
+- [IPGeolocation.io Real-Time Proxy & VPN Detection](https://apis.io/apis/ipgeolocation/ipgeolocation-real-time-proxy-and-vpn-detection/) — Detects VPNs, proxies and residential proxies live in the browser at the moment a user acts, using a lightweight client-side script authorized by registered…
+- [IPGeolocation.io MCP Server](https://apis.io/apis/ipgeolocation/ipgeolocation-mcp-server/) — Official Model Context Protocol server, offered hosted at https://mcp.ipgeolocation.io/mcp over Streamable HTTP with an X-IPGeolocation-API-Key header, and…
 - [IPGeolocation.io ASN Lookup API](https://apis.io/apis/ipgeolocation/ipgeolocation-asn-lookup-api/) — API endpoint for retrieving Autonomous System Number (ASN) information associated with IPv4 addresses, IPv6 addresses, or specific ASN numbers. The response…
 - [IPGeolocation.io Astronomy API](https://apis.io/apis/ipgeolocation/ipgeolocation-astronomy-api/) — API endpoints for retrieving astronomical information for a given location, including sunrise and sunset times, moonrise and moonset times, twilight phases,…
 - [IPGeolocation.io IP Abuse Contact API](https://apis.io/apis/ipgeolocation/ipgeolocation-ip-abuse-contact-api/) — API endpoint for retrieving abuse contact information associated with IPv4 and IPv6 addresses. The response contains registry-based contact details for…
@@ -86,13 +88,19 @@ Everything profiled for IPGeolocation.io is published on APIs.io rather than in 
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### MCP servers (1)
+
+Model Context Protocol servers that expose the API to agents.
+
+- [IPGeolocation.io MCP Server](https://apis.io/servers/ipgeolocation/ipgeolocation-io-mcp-server/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Ipgeolocation Agentic Access](https://apis.io/agentic-access/ipgeolocation/ipgeolocation-agentic-access/)
+- [IPGeolocation.io Agentic Access](https://apis.io/agentic-access/ipgeolocation/ipgeolocation-agentic-access/)
 
-#### JSON Schema (47)
+#### JSON Schema (60)
 
 The data models the API reads and writes.
 
@@ -121,7 +129,7 @@ The data models the API reads and writes.
 - [Location](https://apis.io/schemas/ipgeolocation/ip-location-location/)
 - [Network](https://apis.io/schemas/ipgeolocation/ip-location-network/)
 - [Security](https://apis.io/schemas/ipgeolocation/ip-location-security/)
-- …and 22 more published on APIs.io
+- …and 35 more published on APIs.io
 
 #### JSON Structure (47)
 
@@ -210,18 +218,30 @@ Postman and Open Collection request collections.
 
 - [IPGeolocation.io: Abuse Contact API](https://apis.io/collections/ipgeolocation/open-ipgeolocation-abuse/)
 - [IPGeolocation.io: ASN Lookup API](https://apis.io/collections/ipgeolocation/open-ipgeolocation-asn/)
-- [IPGeolocation.io: Abuse Contact ASN Lookup API](https://apis.io/collections/ipgeolocation/open-ipgeolocation-asn-lookup-api/)
+- [IPGeolocation.io: ASN Lookup API](https://apis.io/collections/ipgeolocation/open-ipgeolocation-asn-lookup-api/)
 - [IPGeolocation.io: Astronomy API](https://apis.io/collections/ipgeolocation/open-ipgeolocation-astronomy/)
-- [IPGeolocation.io: Abuse Contact ASN Lookup Astronomy API](https://apis.io/collections/ipgeolocation/open-ipgeolocation-astronomy-api/)
-- [IPGeolocation.io: Abuse Contact ASN Lookup IP Abuse Contact API](https://apis.io/collections/ipgeolocation/open-ipgeolocation-ip-abuse-contact-api/)
-- [IPGeolocation.io: Abuse Contact ASN Lookup IP Geolocation API](https://apis.io/collections/ipgeolocation/open-ipgeolocation-ip-geolocation-api/)
+- [IPGeolocation.io: Astronomy API](https://apis.io/collections/ipgeolocation/open-ipgeolocation-astronomy-api/)
+- [IPGeolocation.io: IP Abuse Contact API](https://apis.io/collections/ipgeolocation/open-ipgeolocation-ip-abuse-contact-api/)
+- [IPGeolocation.io: IP Geolocation API](https://apis.io/collections/ipgeolocation/open-ipgeolocation-ip-geolocation-api/)
 - [IPGeolocation.io: IPGeolocation API](https://apis.io/collections/ipgeolocation/open-ipgeolocation-ip-location/)
-- [IPGeolocation.io: Abuse Contact ASN Lookup IP Security API](https://apis.io/collections/ipgeolocation/open-ipgeolocation-ip-security-api/)
+- [IPGeolocation.io: IP Security API](https://apis.io/collections/ipgeolocation/open-ipgeolocation-ip-security-api/)
 - [IPGeolocation.io: IP Security API](https://apis.io/collections/ipgeolocation/open-ipgeolocation-security/)
 - [IPGeolocation.io: Date, Time & Timezone API](https://apis.io/collections/ipgeolocation/open-ipgeolocation-timezone/)
-- [IPGeolocation.io: Abuse Contact ASN Lookup Timezone API](https://apis.io/collections/ipgeolocation/open-ipgeolocation-timezone-api/)
+- [IPGeolocation.io: Timezone API](https://apis.io/collections/ipgeolocation/open-ipgeolocation-timezone-api/)
 - [IPGeolocation.io: User Agent API](https://apis.io/collections/ipgeolocation/open-ipgeolocation-user-agent/)
-- [IPGeolocation.io: Abuse Contact ASN Lookup User Agent API](https://apis.io/collections/ipgeolocation/open-ipgeolocation-user-agent-api/)
+- [IPGeolocation.io: User Agent API](https://apis.io/collections/ipgeolocation/open-ipgeolocation-user-agent-api/)
+
+#### Overlays (7)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [IPGeolocation.io Asn Lookup Api Phrasing Overlay](https://apis.io/overlays/ipgeolocation/ipgeolocation-asn-lookup-api-phrasing-overlay/)
+- [IPGeolocation.io Astronomy Api Phrasing Overlay](https://apis.io/overlays/ipgeolocation/ipgeolocation-astronomy-api-phrasing-overlay/)
+- [IPGeolocation.io Ip Abuse Contact Api Phrasing Overlay](https://apis.io/overlays/ipgeolocation/ipgeolocation-ip-abuse-contact-api-phrasing-overlay/)
+- [IPGeolocation.io Ip Geolocation Api Phrasing Overlay](https://apis.io/overlays/ipgeolocation/ipgeolocation-ip-geolocation-api-phrasing-overlay/)
+- [IPGeolocation.io Ip Security Api Phrasing Overlay](https://apis.io/overlays/ipgeolocation/ipgeolocation-ip-security-api-phrasing-overlay/)
+- [IPGeolocation.io Timezone Api Phrasing Overlay](https://apis.io/overlays/ipgeolocation/ipgeolocation-timezone-api-phrasing-overlay/)
+- [IPGeolocation.io User Agent Api Phrasing Overlay](https://apis.io/overlays/ipgeolocation/ipgeolocation-user-agent-api-phrasing-overlay/)
 
 #### Governance rules (2)
 
@@ -234,26 +254,27 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Ipgeolocation Authentication](https://apis.io/security/ipgeolocation/ipgeolocation-authentication/)
-- [Ipgeolocation Domain Security](https://apis.io/security/ipgeolocation/ipgeolocation-domain-security/)
+- [IPGeolocation.io Authentication](https://apis.io/security/ipgeolocation/ipgeolocation-authentication/)
+- [IPGeolocation.io Domain Security](https://apis.io/security/ipgeolocation/ipgeolocation-domain-security/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Ipgeolocation Plans Pricing](https://apis.io/plans/ipgeolocation/ipgeolocation-plans-pricing/)
+- [IPGeolocation.io Plans Pricing](https://apis.io/plans/ipgeolocation/ipgeolocation-plans-pricing/)
+- [IPGeolocation.io Price Estimates](https://apis.io/plans/ipgeolocation/ipgeolocation-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Ipgeolocation Rate Limits](https://apis.io/rate-limits/ipgeolocation/ipgeolocation-rate-limits/)
+- [IPGeolocation.io Rate Limits](https://apis.io/rate-limits/ipgeolocation/ipgeolocation-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Ipgeolocation Finops](https://apis.io/finops/ipgeolocation/ipgeolocation-finops/)
+- [IPGeolocation.io Finops](https://apis.io/finops/ipgeolocation/ipgeolocation-finops/)
 
 ## Where to find this API
 
@@ -261,50 +282,60 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://ipgeolocation.io/)
 - [Documentation](https://ipgeolocation.io/documentation)
+- [Getting started](https://ipgeolocation.io/tutorials/getting-started-with-ip-geolocation-api)
 - [Pricing](https://ipgeolocation.io/pricing.html)
+- [Support](https://ipgeolocation.io/help/key-facts)
 - [Blog](https://ipgeolocation.io/blog)
+- [Terms of service](https://ipgeolocation.io/tos.html)
+- [Privacy policy](https://ipgeolocation.io/privacy.html)
 - [GitHub](https://github.com/IPGeolocation)
+- [Status](https://status.ipgeolocation.io/)
 
 ## API Evangelist rating
 
-**Kin Score 43.0** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 65.0** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 78.6 |
-| Contract quality | 59.6 |
-| Contract governance | 27.3 |
-| Operational transparency | 10.5 |
-| Developer ergonomics | 48.8 |
-| Access clarity | 31.6 |
+| Discoverability | 89.3 |
+| Contract quality | 75.6 |
+| Contract governance | 35.6 |
+| Operational transparency | 26.2 |
+| Developer ergonomics | 76.8 |
+| Access clarity | 68.1 |
 
-**Agent readiness 30.2** — agent-ready
+**Agent readiness 52.1** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | derived (partial credit) |
-| Reversibility Documented | — |
+| Reversibility Documented | na |
 | MCP Server | — |
-| Auth Clarity | bearer (partial credit) |
-| Idempotency | — |
+| Auth Clarity | served (partial credit) |
+| Idempotency | na |
 | Error Semantics | verified |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
-| Agent Skills | — |
-| Well Known Catalog | — |
+| Agent Skills | derived (partial credit) |
+| Well Known Catalog | yes |
 | Consent Identity | — |
 | Agent Card | — |
-| Dry Run Mode | — |
-| Delegated Identity | — |
+| Dry Run Mode | na |
+| Delegated Identity | served (partial credit) |
 | Protected Resource Metadata | — |
-| Dynamic Client Registration | — |
+| Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/ipgeolocation/](https://apis.io/providers/ipgeolocation/).
 
